@@ -61,7 +61,7 @@ CoachMe has no separate coaching backend; the developer does not have access to 
 
 CoachMe is intended to be free. Public release is in preparation and subject to platform review. Text is the primary interaction. Google Drive context and voice functionality depend on available host support; longitudinal and voice behavior remain subject to real-host validation.
 
-CoachMe is an AI reflection tool, not a certified human coach, therapist or emergency service. You remain responsible for your decisions.
+CoachMe was created to make coaching accessible to more people, including those who may not have access to a human executive coach. It offers a free space for leadership reflection and personal development. It is not a substitute for a human executive coach, therapy or emergency support. You remain responsible for your decisions.
 
 
 
